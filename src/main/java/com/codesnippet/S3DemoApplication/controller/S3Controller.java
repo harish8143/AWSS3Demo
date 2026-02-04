@@ -17,6 +17,7 @@ public class S3Controller {
     @PostMapping("/upload")
     public ResponseEntity<String> upload(@RequestParam("file") MultipartFile file) throws IOException, IOException {
         s3Service.uploadFile(file);
+        System.out.println("The file has been fetched in the form of json and XML formmat ");
         return ResponseEntity.ok("File uploaded successfully!");
     }
 

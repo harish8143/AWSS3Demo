@@ -24,6 +24,8 @@ public class S3Config {
         return S3Client.builder()
                 .region(Region.of(region))
                 .credentialsProvider(StaticCredentialsProvider.create(awsBasicCredentials))
+//        System.out.println("The product has been merged in the form of the Basic credi" +
+//                "");
                 .build();
 
     }
